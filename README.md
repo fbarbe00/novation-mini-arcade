@@ -1,3 +1,5 @@
+
+
 # Novation mini arcade
 
 This repository is a collection of simple arcade games for the Novation Launchpad Mini. The games are written in Python and use novation-launchpad to interface with the Launchpad Mini. It should work with any launchpad with a 8x8 grid of buttons.
@@ -23,6 +25,6 @@ The code is not optimised at all. There's many places where it could be improved
 ## Games
 The following games have been implemented:
 - Pong
-- Flappy Bird (no gravity)
+- Flappy Bird
 - Tetris
 - Space Invaders
